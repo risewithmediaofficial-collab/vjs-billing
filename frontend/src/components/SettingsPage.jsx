@@ -418,6 +418,7 @@ export default function SettingsPage({ goldRate, onUpdateGoldRate, silverRate, o
 
       {showBullionModal && (
         <BullionRatesModal
+          canApplyRates={true}
           onClose={() => setShowBullionModal(false)}
           onRatesApplied={(newGold, newSilver) => {
             if (newGold) {

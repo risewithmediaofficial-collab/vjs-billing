@@ -690,10 +690,7 @@ function AppInner() {
             <BullionRatesModal
               onClose={() => setShowBullionModal(false)}
               currentStore={currentStore}
-              onRatesApplied={({ goldRate: newGold, silverRate: newSilver }) => {
-                if (newGold) setGoldRateState(newGold);
-                if (newSilver) setSilverRateState(newSilver);
-              }}
+              canApplyRates={false}
             />
           </Suspense>
         )}
@@ -717,10 +714,7 @@ function AppInner() {
             <BullionRatesModal
               onClose={() => setShowBullionModal(false)}
               currentStore={currentStore}
-              onRatesApplied={({ goldRate: newGold, silverRate: newSilver }) => {
-                if (newGold) setGoldRateState(newGold);
-                if (newSilver) setSilverRateState(newSilver);
-              }}
+              canApplyRates={false}
             />
           </Suspense>
         )}
@@ -1103,6 +1097,7 @@ function AppInner() {
         <Suspense fallback={null}>
           <BullionRatesModal
             currentStore={currentStore}
+            canApplyRates={currentStaff?.role === 'Admin' || currentStaff?.role === 'Manager'}
             onClose={() => setShowBullionModal(false)}
             onRatesApplied={(newGold, newSilver) => {
               if (newGold) handleUpdateGoldRate(newGold);

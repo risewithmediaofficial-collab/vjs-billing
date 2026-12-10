@@ -9,7 +9,8 @@ import useScrollLock from '../useScrollLock.js';
 export default function BullionRatesModal({ 
   onClose, 
   currentStore = 'store-1', 
-  onRatesApplied = null 
+  onRatesApplied = null,
+  canApplyRates = false
 }) {
   const [ratesData, setRatesData] = useState(null);
   const [loading, setLoading] = useState(true);
@@ -150,15 +151,17 @@ export default function BullionRatesModal({
               <RefreshCw size={12} className={refreshing ? 'animate-spin text-amber-600' : 'text-amber-600'} />
               <span>{refreshing ? 'Refreshing...' : 'Refresh'}</span>
             </button>
-            <button
-              onClick={handleApplyToStore}
-              disabled={loading || applying || !norm.gold22k}
-              className="px-3 py-1 rounded-lg text-xs font-bold bg-amber-500 hover:bg-amber-400 text-white transition-all flex items-center gap-1.5 cursor-pointer shadow-xs disabled:opacity-60"
-              title="Apply 22K Gold and 999 Silver to live store billing rate"
-            >
-              <CheckCircle2 size={13} />
-              <span>{applying ? 'Applying...' : 'Apply to Store'}</span>
-            </button>
+            {canApplyRates && (
+              <button
+                onClick={handleApplyToStore}
+                disabled={loading || applying || !norm.gold22k}
+                className="px-3 py-1 rounded-lg text-xs font-bold bg-amber-500 hover:bg-amber-400 text-white transition-all flex items-center gap-1.5 cursor-pointer shadow-xs disabled:opacity-60"
+                title="Apply 22K Gold and 999 Silver to live store billing rate"
+              >
+                <CheckCircle2 size={13} />
+                <span>{applying ? 'Applying...' : 'Apply to Store'}</span>
+              </button>
+            )}
           </div>
         </div>
 
