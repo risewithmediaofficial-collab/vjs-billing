@@ -79,7 +79,7 @@ export default function LoginScreen({ onLogin, onBackToLanding, redirectReason =
           <img
             src="/logo.png"
             alt="SRI VIJHAY LAKSHMI JEWEL PALACE"
-            className="h-36 sm:h-40 w-auto mx-auto mb-3 object-contain drop-shadow-md"
+            className="h-44 sm:h-52 w-auto mx-auto mb-3 object-contain drop-shadow-md"
           />
           <h1 className="font-cinzel text-xl sm:text-2xl font-black text-[#551f1f] tracking-wider mb-0.5 leading-snug">
             SRI VIJHAY LAKSHMI JEWEL PALACE

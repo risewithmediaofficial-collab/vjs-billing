@@ -216,7 +216,7 @@ export default function LandingPage({
           
           {/* Brand Logo (Larger logo on top, name below) */}
           <a href="#" className="flex flex-col items-center text-center shrink-0 min-w-0 group">
-            <div className="w-11 h-11 sm:w-14 sm:h-14 flex items-center justify-center shrink-0">
+            <div className="w-14 h-14 sm:w-20 sm:h-20 flex items-center justify-center shrink-0">
               <img src="/logo-icon.png" alt="Sri Vijhay Lakshmi Jewel Palace" className="w-full h-full object-contain drop-shadow-xs group-hover:scale-105 transition-transform" />
             </div>
             <div className="flex flex-col items-center leading-none mt-0.5">
@@ -306,7 +306,7 @@ export default function LandingPage({
           <div className="relative w-[85vw] max-w-[320px] bg-white h-full shadow-2xl flex flex-col border-l border-[#cbadab] p-4 sm:p-6 space-y-4 overflow-y-auto">
             <div className="flex items-start justify-between border-b border-gray-100 pb-3">
               <div className="flex flex-col items-center text-center flex-1 pl-6">
-                <div className="w-16 h-16 flex items-center justify-center shrink-0 mb-1">
+                <div className="w-24 h-24 flex items-center justify-center shrink-0 mb-1.5">
                   <img src="/logo-icon.png" alt="Logo" className="w-full h-full object-contain" />
                 </div>
                 <span className="font-cinzel text-xs font-black text-[#551f1f] block leading-tight">SRI VIJHAY LAKSHMI</span>
@@ -1352,8 +1352,8 @@ export default function LandingPage({
             
             {/* Col 1: Brand Info */}
             <div className="space-y-3">
-              <div className="inline-block bg-[#fefefe] rounded-2xl p-3 shadow-md border border-[#dccd88]">
-                <img src="/logo.png" alt="SRI VIJHAY LAKSHMI JEWEL PALACE" className="h-28 w-auto object-contain" />
+              <div className="inline-block bg-[#fefefe] rounded-2xl p-3.5 shadow-md border border-[#dccd88]">
+                <img src="/logo.png" alt="SRI VIJHAY LAKSHMI JEWEL PALACE" className="h-36 sm:h-40 w-auto object-contain" />
               </div>
               <span className="font-cinzel text-base font-bold text-white tracking-wider block">SRI VIJHAY LAKSHMI JEWEL PALACE</span>
               <p className="text-[11.5px] leading-relaxed">

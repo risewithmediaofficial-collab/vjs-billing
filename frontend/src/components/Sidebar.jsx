@@ -79,7 +79,7 @@ function SidebarComponent({ activeTab, setActiveTab, currentStaff, onLogout, col
               <X size={20} />
             </button>
           )}
-          <div className={`${collapsed ? 'w-11 h-11' : 'w-16 h-16'} flex items-center justify-center shrink-0 transition-all`}>
+          <div className={`${collapsed ? 'w-14 h-14' : 'w-24 h-24'} flex items-center justify-center shrink-0 transition-all`}>
             <img src="/logo-icon.png" alt="Sri Vijhay Lakshmi Jewel Palace" className="w-full h-full object-contain drop-shadow-xs" />
           </div>
           {!collapsed && (

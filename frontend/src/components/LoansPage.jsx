@@ -223,7 +223,7 @@ function LoanCardBillPreview({ loan, initialSide = 'front', onClose }) {
               <div className="border-b-2 border-gray-900 pb-2 mb-2">
                 <div className="flex items-start justify-between gap-2">
                   <div className="flex flex-col items-start flex-1">
-                    <div className="w-16 h-16 flex items-center justify-center shrink-0 mb-1">
+                    <div className="w-24 h-24 flex items-center justify-center shrink-0 mb-1.5">
                       <img src="/logo-icon.png" alt="Logo" className="w-full h-full object-contain" />
                     </div>
                     <div className="font-black text-base sm:text-lg tracking-wide uppercase text-gray-900 leading-tight">{SHOP_INFO.name}</div>
@@ -905,7 +905,7 @@ function LoanCustomerCardModal({ loan, onClose }) {
             {/* Top Row: Shop Info Left, Packet No Right */}
             <div className="flex items-start justify-between gap-2 border-b border-blue-300 pb-2">
               <div className="flex-1 flex flex-col items-start">
-                <div className="w-14 h-14 rounded-xl bg-white border border-blue-200 flex items-center justify-center shrink-0 p-1 shadow-2xs mb-1">
+                <div className="w-20 h-20 rounded-xl bg-white border border-blue-200 flex items-center justify-center shrink-0 p-1 shadow-2xs mb-1.5">
                   <img src="/logo-icon.png" alt="Logo" className="w-full h-full object-contain" />
                 </div>
                 <span className="font-black text-xs sm:text-sm text-blue-950 uppercase tracking-wide leading-tight">

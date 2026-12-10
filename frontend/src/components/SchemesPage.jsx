@@ -32,7 +32,7 @@ function PassbookFront({ scheme, totalPaid, bonusAmt, estimatedMaturityValue, sh
       <div className="border-b-2 border-amber-500 pb-2.5 mb-2">
         <div className="flex items-start justify-between">
           <div className="flex flex-col items-start">
-            <div className={`w-14 h-14 rounded-xl flex items-center justify-center shadow-sm shrink-0 border p-1 bg-white mb-1 ${
+            <div className={`w-20 h-20 rounded-xl flex items-center justify-center shadow-sm shrink-0 border p-1 bg-white mb-1.5 ${
               isSilver ? 'border-slate-400' : 'border-amber-400'
             }`}>
               <img src="/logo-icon.png" alt="Logo" className="w-full h-full object-contain" />
@@ -245,7 +245,7 @@ function PassbookBack({ scheme, shopInfo }) {
       <div className="border-b-2 border-amber-500 pb-2.5 mb-2">
         <div className="flex items-start justify-between">
           <div className="flex flex-col items-start">
-            <div className="w-14 h-14 rounded-xl bg-white flex items-center justify-center shadow-sm shrink-0 border border-amber-400 p-1 mb-1">
+            <div className="w-20 h-20 rounded-xl bg-white flex items-center justify-center shadow-sm shrink-0 border border-amber-400 p-1 mb-1.5">
               <img src="/logo-icon.png" alt="Logo" className="w-full h-full object-contain" />
             </div>
             <h2 className="font-extrabold text-sm sm:text-base text-gray-900 tracking-wide uppercase leading-tight">

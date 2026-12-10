@@ -93,7 +93,7 @@ function BillContent({ bill, viewMode }) {
       <div className="border-b-2 border-amber-500 pb-3 mb-2">
         <div className="flex items-start justify-between gap-3">
           <div className="flex flex-col items-start">
-            <div className="w-16 h-16 flex items-center justify-center shrink-0 mb-1">
+            <div className="w-24 h-24 flex items-center justify-center shrink-0 mb-1.5">
               <img src="/logo-icon.png" alt="Logo" className="w-full h-full object-contain" />
             </div>
             <h1 className="font-extrabold text-base text-gray-900 tracking-wide uppercase leading-tight">{SHOP_INFO.name}</h1>
@@ -415,7 +415,7 @@ export function BillBacksideTerms({ shopInfo = SHOP_INFO }) {
       <div className="bg-gradient-to-r from-amber-500 via-orange-500 to-amber-600 text-white px-6 py-5 text-center relative shadow-inner">
         {/* Diamond / Jewellery Logo Mark */}
         <div className="flex justify-center mb-2">
-          <div className="w-16 h-16 border border-white/70 rounded-2xl flex items-center justify-center bg-white/95 shadow-sm p-1.5">
+          <div className="w-20 h-20 border border-white/70 rounded-2xl flex items-center justify-center bg-white/95 shadow-sm p-1.5">
             <img src="/logo-icon.png" alt="Logo" className="w-full h-full object-contain" />
           </div>
         </div>
