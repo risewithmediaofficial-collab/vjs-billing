@@ -76,11 +76,13 @@ export default function LoginScreen({ onLogin, onBackToLanding, redirectReason =
 
         {/* Logo / Header with Luxury Palette */}
         <div className="text-center mb-6">
-          <div className="w-20 h-20 rounded-2xl bg-[#551f1f] border-2 border-[#dccd88] flex items-center justify-center mx-auto mb-3 shadow-xl gold-pulse">
-            <Gem size={34} className="text-[#ffffd6]" />
-          </div>
-          <h1 className="font-cinzel text-2xl sm:text-3xl font-black text-[#551f1f] tracking-wider mb-0.5">
-            VJS JEWELLERY
+          <img
+            src="/logo.png"
+            alt="SRI VIJHAY LAKSHMI JEWEL PALACE"
+            className="h-28 w-auto mx-auto mb-3 object-contain drop-shadow-md"
+          />
+          <h1 className="font-cinzel text-xl sm:text-2xl font-black text-[#551f1f] tracking-wider mb-0.5 leading-snug">
+            SRI VIJHAY LAKSHMI JEWEL PALACE
           </h1>
           <p className="text-[#a49141] text-xs tracking-widest uppercase font-bold">
             Staff &amp; Management Portal

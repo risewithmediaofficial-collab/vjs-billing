@@ -6,7 +6,7 @@ const SettingSchema = new mongoose.Schema(
     goldRate:   { type: Number, default: 7500 },
     silverRate: { type: Number, default: 85 },
     shopInfo: {
-      name:      { type: String, default: 'VJS Jewellery' },
+      name:      { type: String, default: 'SRI VIJHAY LAKSHMI JEWEL PALACE' },
       address:   { type: String, default: '123, Gold Market Street, Hyderabad - 500001' },
       phone:     { type: String, default: '+91 98765 43210' },
       email:     { type: String, default: 'vjsjewellery@gmail.com' },

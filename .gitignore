@@ -25,3 +25,5 @@ Thumbs.db
 # Testing & Artifacts
 .playwright-mcp/
 *.png
+!frontend/public/*.png
+!frontend/src/assets/*.png

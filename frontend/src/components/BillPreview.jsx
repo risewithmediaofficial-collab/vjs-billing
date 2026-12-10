@@ -93,8 +93,8 @@ function BillContent({ bill, viewMode }) {
       <div className="border-b-2 border-amber-500 pb-3 mb-2">
         <div className="flex items-start justify-between">
           <div className="flex items-start gap-2.5">
-            <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-amber-500 to-amber-700 flex items-center justify-center text-white font-bold text-xl shadow-sm shrink-0 border border-amber-400">
-              VJS
+            <div className="w-12 h-12 rounded-xl bg-[#ffffd6]/60 flex items-center justify-center shadow-sm shrink-0 border border-amber-400 p-1">
+              <img src="/logo-icon.png" alt="Logo" className="w-full h-full object-contain" />
             </div>
             <div>
               <h1 className="font-extrabold text-base text-gray-900 tracking-wide uppercase">{SHOP_INFO.name}</h1>
@@ -417,13 +417,13 @@ export function BillBacksideTerms({ shopInfo = SHOP_INFO }) {
       <div className="bg-gradient-to-r from-amber-500 via-orange-500 to-amber-600 text-white px-6 py-5 text-center relative shadow-inner">
         {/* Diamond / Jewellery Logo Mark */}
         <div className="flex justify-center mb-1.5">
-          <div className="w-9 h-9 border border-white/50 rounded-lg flex items-center justify-center bg-white/20 backdrop-blur-xs shadow-xs">
-            <Sparkles size={18} className="text-white" />
+          <div className="w-11 h-11 border border-white/60 rounded-xl flex items-center justify-center bg-white/95 shadow-xs p-1">
+            <img src="/logo-icon.png" alt="Logo" className="w-full h-full object-contain" />
           </div>
         </div>
         {/* Shop Name */}
-        <h2 className="text-2xl sm:text-3xl font-serif font-black tracking-wider uppercase text-white drop-shadow-xs">
-          {shopInfo.name || 'VJS JEWELLERY'}
+        <h2 className="text-xl sm:text-2xl font-serif font-black tracking-wider uppercase text-white drop-shadow-xs">
+          {shopInfo.name || 'SRI VIJHAY LAKSHMI JEWEL PALACE'}
         </h2>
         {/* Shop Address */}
         <p className="text-[11px] sm:text-xs text-amber-50 font-medium tracking-wide mt-0.5">

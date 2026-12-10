@@ -128,12 +128,12 @@ export const initialStaff = [
 ];
 
 export const SHOP_INFO = {
-  name: 'VJS Jewellery',
+  name: 'SRI VIJHAY LAKSHMI JEWEL PALACE',
   address: '123, Gold Market Street, Hyderabad - 500001',
   phone: '+91 98765 43210',
   email: 'vjsjewellery@gmail.com',
   gstNumber: '36AABCV1234M1Z5',
-  logo: null,
+  logo: '/logo.png',
 };
 
 export const GST_RATE = 0.03; // 3%

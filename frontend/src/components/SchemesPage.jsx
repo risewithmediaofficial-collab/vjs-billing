@@ -32,14 +32,14 @@ function PassbookFront({ scheme, totalPaid, bonusAmt, estimatedMaturityValue, sh
       <div className="border-b-2 border-amber-500 pb-2.5 mb-2">
         <div className="flex items-start justify-between">
           <div className="flex items-start gap-2.5">
-            <div className={`w-11 h-11 rounded-xl flex items-center justify-center text-white font-bold text-lg shadow-sm shrink-0 border ${
-              isSilver ? 'bg-gradient-to-br from-slate-500 to-slate-700 border-slate-400' : 'bg-gradient-to-br from-amber-500 to-amber-700 border-amber-400'
+            <div className={`w-11 h-11 rounded-xl flex items-center justify-center shadow-sm shrink-0 border p-1 bg-white ${
+              isSilver ? 'border-slate-400' : 'border-amber-400'
             }`}>
-              VJS
+              <img src="/logo-icon.png" alt="Logo" className="w-full h-full object-contain" />
             </div>
             <div>
-              <h1 className="font-extrabold text-base text-gray-900 tracking-wide uppercase leading-tight">
-                {shopInfo.name || 'VJS JEWELLERY'}
+              <h1 className="font-extrabold text-sm sm:text-base text-gray-900 tracking-wide uppercase leading-tight">
+                {shopInfo.name || 'SRI VIJHAY LAKSHMI JEWEL PALACE'}
               </h1>
               <p className="text-[10px] text-gray-600 leading-tight mt-0.5">{shopInfo.address}</p>
               <p className="text-[10px] text-gray-600">Ph: {shopInfo.phone} | Email: {shopInfo.email}</p>
@@ -229,7 +229,7 @@ function PassbookFront({ scheme, totalPaid, bonusAmt, estimatedMaturityValue, sh
           <div className="h-16 border border-dashed border-gray-400 rounded-lg mb-1 flex items-center justify-center bg-gray-50/50">
             <span className="text-[9px] text-gray-400 font-medium">[ Store Seal & Signature ]</span>
           </div>
-          <p className="text-[11px] font-bold text-gray-800">For {shopInfo.name || 'VJS JEWELLERY'}</p>
+          <p className="text-[11px] font-bold text-gray-800">For {shopInfo.name || 'SRI VIJHAY LAKSHMI JEWEL PALACE'}</p>
           <p className="text-[9.5px] text-gray-500">Authorized Signatory</p>
         </div>
       </div>
@@ -247,12 +247,12 @@ function PassbookBack({ scheme, shopInfo }) {
       <div className="border-b-2 border-amber-500 pb-2.5 mb-2">
         <div className="flex items-start justify-between">
           <div className="flex items-start gap-2.5">
-            <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-amber-500 to-amber-700 flex items-center justify-center text-white font-bold text-lg shadow-sm shrink-0 border border-amber-400">
-              VJS
+            <div className="w-11 h-11 rounded-xl bg-white flex items-center justify-center shadow-sm shrink-0 border border-amber-400 p-1">
+              <img src="/logo-icon.png" alt="Logo" className="w-full h-full object-contain" />
             </div>
             <div>
-              <h2 className="font-extrabold text-base text-gray-900 tracking-wide uppercase leading-tight">
-                {shopInfo.name || 'VJS JEWELLERY'}
+              <h2 className="font-extrabold text-sm sm:text-base text-gray-900 tracking-wide uppercase leading-tight">
+                {shopInfo.name || 'SRI VIJHAY LAKSHMI JEWEL PALACE'}
               </h2>
               <p className="text-[10px] text-gray-600 leading-tight mt-0.5">{shopInfo.address}</p>
               <p className="text-[10px] text-gray-600">Ph: {shopInfo.phone} | Email: {shopInfo.email}</p>
@@ -366,7 +366,7 @@ function SchemeTermsModal({ onClose, shopInfo = {} }) {
       <html>
       <head>
         <meta charset="UTF-8">
-        <title>Savings Scheme Terms & Conditions - ${shopInfo?.name || 'VJS Jewellery'}</title>
+        <title>Savings Scheme Terms & Conditions - ${shopInfo?.name || 'SRI VIJHAY LAKSHMI JEWEL PALACE'}</title>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -439,7 +439,7 @@ function SchemeTermsModal({ onClose, shopInfo = {} }) {
             <Sparkles className="text-amber-600 shrink-0 mt-0.5" size={16} />
             <div>
               <p className="text-xs font-bold text-amber-900">Gold & Silver 11+1</p>
-              <p className="text-[11px] text-amber-800 leading-tight mt-0.5">Pay 11 months, 12th month paid free as bonus by {shopInfo.name || 'VJS Jewellery'}.</p>
+              <p className="text-[11px] text-amber-800 leading-tight mt-0.5">Pay 11 months, 12th month paid free as bonus by {shopInfo.name || 'SRI VIJHAY LAKSHMI JEWEL PALACE'}.</p>
             </div>
           </div>
           <div className="p-2.5 rounded-xl bg-emerald-50 border border-emerald-200 flex items-start gap-2">
@@ -525,7 +525,7 @@ function SchemeTermsModal({ onClose, shopInfo = {} }) {
 
         {/* Modal Footer */}
         <div className="pt-3 border-t border-gray-200 flex items-center justify-between shrink-0 text-xs text-gray-500">
-          <span>{shopInfo.name || 'VJS Jewellery'} — Customer Savings Scheme Policy</span>
+          <span>{shopInfo.name || 'SRI VIJHAY LAKSHMI JEWEL PALACE'} — Customer Savings Scheme Policy</span>
           <button
             onClick={onClose}
             className="py-1.5 px-4 rounded-xl bg-gray-100 hover:bg-gray-200 text-gray-700 font-semibold text-xs transition-all"

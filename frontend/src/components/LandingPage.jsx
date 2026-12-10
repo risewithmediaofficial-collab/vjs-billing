@@ -215,17 +215,16 @@ export default function LandingPage({
         <div className="max-w-7xl mx-auto px-2.5 sm:px-6 lg:px-8 h-14 sm:h-20 flex items-center justify-between gap-1 sm:gap-4">
           
           {/* Brand Logo */}
-          <div className="flex items-center gap-1.5 sm:gap-3 shrink-0 min-w-0">
-            <div className="w-7 h-7 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl bg-[#551f1f] border border-[#dccd88] flex items-center justify-center shrink-0 shadow-sm">
-              <Gem size={15} className="text-[#ffffd6] sm:hidden" />
-              <Gem size={22} className="text-[#ffffd6] hidden sm:block" />
-            </div>
-            <a href="#" className="flex flex-col justify-center">
-              <span className="font-cinzel text-xs xs:text-sm sm:text-xl lg:text-2xl font-black tracking-wider text-[#551f1f] uppercase whitespace-nowrap leading-none">
-                VJS JEWELLERY
+          <div className="flex items-center gap-1.5 sm:gap-2.5 shrink-0 min-w-0">
+            <a href="#" className="w-8 h-8 sm:w-11 sm:h-11 rounded-lg sm:rounded-xl bg-[#ffffd6]/80 border border-[#dccd88] flex items-center justify-center shrink-0 shadow-xs p-0.5 sm:p-1">
+              <img src="/logo-icon.png" alt="Sri Vijhay Lakshmi Jewel Palace" className="w-full h-full object-contain" />
+            </a>
+            <a href="#" className="flex flex-col justify-center min-w-0">
+              <span className="font-cinzel text-[9.5px] xs:text-[10.5px] sm:text-sm lg:text-base font-black tracking-wide text-[#551f1f] uppercase whitespace-nowrap leading-tight">
+                SRI VIJHAY LAKSHMI
               </span>
-              <span className="hidden md:block text-[8px] sm:text-[9.5px] font-bold tracking-[0.18em] text-[#a49141] uppercase whitespace-nowrap leading-none mt-0.5">
-                Fine Jewellery &amp; Bullion
+              <span className="text-[7.5px] xs:text-[8px] sm:text-[10px] font-bold tracking-[0.16em] text-[#a49141] uppercase whitespace-nowrap leading-none mt-0.5">
+                JEWEL PALACE
               </span>
             </a>
           </div>
@@ -306,13 +305,13 @@ export default function LandingPage({
           />
           <div className="relative w-[85vw] max-w-[320px] bg-white h-full shadow-2xl flex flex-col border-l border-[#cbadab] p-4 sm:p-6 space-y-4 overflow-y-auto">
             <div className="flex items-center justify-between border-b border-gray-100 pb-3">
-              <div className="flex items-center gap-2">
-                <div className="w-7 h-7 rounded-lg bg-[#551f1f] border border-[#dccd88] flex items-center justify-center shadow-xs">
-                  <Gem size={15} className="text-[#ffffd6]" />
+              <div className="flex items-center gap-2.5 min-w-0">
+                <div className="w-9 h-9 rounded-xl bg-[#ffffd6]/80 border border-[#dccd88] flex items-center justify-center shadow-xs p-0.5 shrink-0">
+                  <img src="/logo-icon.png" alt="Logo" className="w-full h-full object-contain" />
                 </div>
-                <div>
-                  <span className="font-cinzel text-base font-black text-[#551f1f] block leading-tight">VJS JEWELLERY</span>
-                  <span className="text-[8.5px] text-[#a49141] font-bold tracking-widest uppercase">Fine Jewellery &amp; Bullion</span>
+                <div className="min-w-0">
+                  <span className="font-cinzel text-xs font-black text-[#551f1f] block leading-tight">SRI VIJHAY LAKSHMI</span>
+                  <span className="text-[8.5px] text-[#a49141] font-bold tracking-widest uppercase block">JEWEL PALACE</span>
                 </div>
               </div>
               <button
@@ -1054,7 +1053,7 @@ export default function LandingPage({
                 Custom Your Jewelry Now
               </h2>
               <p className="text-[#ffffd6]/90 text-xs sm:text-sm leading-relaxed">
-                Embrace the beauty of individuality and create jewelry as unique as you are with VJS Jewellery. Let your imagination soar, and let our master goldsmiths craft your dreams into stunning reality.
+                Embrace the beauty of individuality and create jewelry as unique as you are with Sri Vijhay Lakshmi Jewel Palace. Let your imagination soar, and let our master goldsmiths craft your dreams into stunning reality.
               </p>
               <div className="pt-2">
                 <a
@@ -1355,7 +1354,10 @@ export default function LandingPage({
             
             {/* Col 1: Brand Info */}
             <div className="space-y-3">
-              <span className="font-cinzel text-xl font-bold text-white tracking-wider">VJS JEWELLERY</span>
+              <div className="inline-block bg-[#fefefe] rounded-2xl p-2.5 shadow-md border border-[#dccd88]">
+                <img src="/logo.png" alt="SRI VIJHAY LAKSHMI JEWEL PALACE" className="h-20 w-auto object-contain" />
+              </div>
+              <span className="font-cinzel text-base font-bold text-white tracking-wider block">SRI VIJHAY LAKSHMI JEWEL PALACE</span>
               <p className="text-[11.5px] leading-relaxed">
                 Purveyors of pure 916 BIS Hallmark jewellery, bridal collections, low-interest jewel loans, and transparent bullion trading since 1994.
               </p>
@@ -1417,7 +1419,7 @@ export default function LandingPage({
           {/* Bottom Copyright */}
           <div className="pt-6 border-t border-[#dccd88]/20 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-[#cbadab]">
             <div>
-              © 2026 VJS Jewellery. All Rights Reserved. 100% BIS HUID Hallmark Certified.
+              © 2026 SRI VIJHAY LAKSHMI JEWEL PALACE. All Rights Reserved. 100% BIS HUID Hallmark Certified.
             </div>
             <div className="flex gap-4 items-center">
               <a href="#" className="hover:text-white">Privacy Policy</a>
