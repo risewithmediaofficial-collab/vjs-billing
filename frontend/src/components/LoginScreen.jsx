@@ -58,7 +58,7 @@ export default function LoginScreen({ onLogin, onBackToLanding, redirectReason =
         <div className="absolute -bottom-24 -right-24 w-96 h-96 bg-[#cbadab]/40 rounded-full blur-3xl opacity-70" />
       </div>
 
-      <div className="w-full max-w-sm relative animate-fade-in space-y-4">
+      <div className="w-full max-w-4xl relative animate-fade-in space-y-6">
         
         {/* Back to Storefront Link */}
         {onBackToLanding && (
@@ -74,23 +74,25 @@ export default function LoginScreen({ onLogin, onBackToLanding, redirectReason =
           </div>
         )}
 
-        {/* Logo / Header with Luxury Palette */}
-        <div className="text-center mb-6">
-          <img
-            src="/logo.png"
-            alt="SRI VIJHAY LAKSHMI JEWEL PALACE"
-            className="h-44 sm:h-52 w-auto mx-auto mb-3 object-contain drop-shadow-md"
-          />
-          <h1 className="font-cinzel text-xl sm:text-2xl font-black text-[#551f1f] tracking-wider mb-0.5 leading-snug">
-            SRI VIJHAY LAKSHMI JEWEL PALACE
-          </h1>
-          <p className="text-[#a49141] text-xs tracking-widest uppercase font-bold">
-            Staff &amp; Management Portal
-          </p>
-        </div>
+        {/* 2-Column Split: Logo + Text Left, Login Form Right */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          {/* Left Column: Large Logo + Brand Text */}
+          <div className="lg:col-span-6 text-center flex flex-col items-center justify-center">
+            <img
+              src="/logo.png"
+              alt="SRI VIJHAY LAKSHMI JEWEL PALACE"
+              className="h-44 sm:h-56 lg:h-64 w-auto mx-auto mb-4 object-contain drop-shadow-md"
+            />
+            <h1 className="font-cinzel text-xl sm:text-2xl lg:text-3xl font-black text-[#551f1f] tracking-wider mb-1 leading-snug">
+              SRI VIJHAY LAKSHMI JEWEL PALACE
+            </h1>
+            <p className="text-[#a49141] text-xs sm:text-sm tracking-widest uppercase font-bold">
+              Staff &amp; Management Portal
+            </p>
+          </div>
 
-        {/* Login Card */}
-        <div className="bg-white rounded-3xl shadow-xl border border-[#cbadab]/60 p-7 sm:p-8">
+          {/* Right Column: Login Card */}
+          <div className="lg:col-span-6 w-full max-w-md mx-auto bg-white rounded-3xl shadow-xl border border-[#cbadab]/60 p-7 sm:p-8">
           <div className="flex items-center gap-2 mb-6 border-b border-gray-100 pb-3">
             <div className="w-7 h-7 rounded-lg bg-[#ffffd6] border border-[#dccd88] flex items-center justify-center text-[#551f1f]">
               <LogIn size={15} />
@@ -179,6 +181,7 @@ export default function LoginScreen({ onLogin, onBackToLanding, redirectReason =
           <p className="text-center text-gray-400 text-[11px] mt-4">
             Default Admin: <strong className="text-gray-700">System Admin</strong> • PIN: <strong className="text-gray-700">0000</strong>
           </p>
+          </div>
         </div>
       </div>
     </div>
