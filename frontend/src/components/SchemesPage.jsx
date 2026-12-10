@@ -366,6 +366,7 @@ function SchemeTermsModal({ onClose, shopInfo = {} }) {
       <html>
       <head>
         <meta charset="UTF-8">
+        <base href="${window.location.origin}/" />
         <title>Savings Scheme Terms & Conditions - ${shopInfo?.name || 'SRI VIJHAY LAKSHMI JEWEL PALACE'}</title>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -561,6 +562,7 @@ function SchemeReceipt({ scheme, onClose, goldRate, silverRate }) {
       <html>
       <head>
         <meta charset="UTF-8">
+        <base href="${window.location.origin}/" />
         <title>Scheme Passbook - ${scheme.customerName} - ${shopInfo.name}</title>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

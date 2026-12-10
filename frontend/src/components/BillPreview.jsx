@@ -592,6 +592,7 @@ export default function BillPreview({ bill, onClose }) {
     w.document.write(`
       <!DOCTYPE html><html><head>
       <meta charset="UTF-8">
+      <base href="${window.location.origin}/" />
       <title>${title} - ${SHOP_INFO.name}</title>
       <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
       <style>

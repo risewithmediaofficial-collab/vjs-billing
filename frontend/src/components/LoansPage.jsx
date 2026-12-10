@@ -63,6 +63,7 @@ function LoanCardBillPreview({ loan, initialSide = 'front', onClose }) {
     w.document.write(`
       <!DOCTYPE html><html><head>
       <meta charset="UTF-8">
+      <base href="${window.location.origin}/" />
       <title>${title} - ${SHOP_INFO.name}</title>
       <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
       <style>
@@ -222,8 +223,8 @@ function LoanCardBillPreview({ loan, initialSide = 'front', onClose }) {
               <div className="border-b-2 border-gray-900 pb-2 mb-2">
                 <div className="flex items-start justify-between gap-2">
                   <div className="flex items-start gap-2 flex-1">
-                    <div className="w-10 h-10 rounded-full border-2 border-gray-800 flex items-center justify-center shrink-0 bg-gray-100">
-                      <span className="text-[7px] font-black text-gray-500 text-center leading-tight">LOGO</span>
+                    <div className="w-11 h-11 rounded-xl border border-amber-400 flex items-center justify-center shrink-0 bg-[#ffffd6]/60 p-1">
+                      <img src="/logo-icon.png" alt="Logo" className="w-full h-full object-contain" />
                     </div>
                     <div>
                       <div className="font-black text-lg tracking-wide uppercase text-gray-900 leading-tight">{SHOP_INFO.name}</div>
@@ -722,6 +723,7 @@ function LoanCustomerCardModal({ loan, onClose }) {
       w.document.write(`
         <!DOCTYPE html><html><head>
         <meta charset="UTF-8">
+        <base href="${window.location.origin}/" />
         <title>A4-CUSTOMER-PLEDGE-RECEIPT-${loan.loanNumber} - ${SHOP_INFO.name}</title>
         <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
         <style>
@@ -812,6 +814,7 @@ function LoanCustomerCardModal({ loan, onClose }) {
       w.document.write(`
         <!DOCTYPE html><html><head>
         <meta charset="UTF-8">
+        <base href="${window.location.origin}/" />
         <title>CUSTOMER-CARD-${loan.loanNumber} - ${SHOP_INFO.name}</title>
         <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
         <style>
@@ -903,17 +906,22 @@ function LoanCustomerCardModal({ loan, onClose }) {
           >
             {/* Top Row: Shop Info Left, Packet No Right */}
             <div className="flex items-start justify-between gap-2 border-b border-blue-300 pb-2">
-              <div className="flex-1">
-                <div className="flex items-center gap-1">
-                  <span className="font-black text-xs sm:text-sm text-blue-950 uppercase tracking-wide leading-tight">
-                    {SHOP_INFO.name}
-                  </span>
+              <div className="flex-1 flex items-start gap-2">
+                <div className="w-9 h-9 rounded-lg bg-white border border-blue-200 flex items-center justify-center shrink-0 p-0.5 shadow-2xs">
+                  <img src="/logo-icon.png" alt="Logo" className="w-full h-full object-contain" />
                 </div>
-                <div className="text-[10px] font-bold text-blue-800 uppercase leading-tight mt-0.5">
-                  {JEWEL_LOAN_COMPANY_DETAILS?.branchBox?.city?.split('-')[0]?.trim() || 'KRISHNAGIRI MAIN'} BRANCH
-                </div>
-                <div className="text-[9.5px] text-gray-700 leading-tight">
-                  Ph: {SHOP_INFO.phone}
+                <div>
+                  <div className="flex items-center gap-1">
+                    <span className="font-black text-xs sm:text-sm text-blue-950 uppercase tracking-wide leading-tight">
+                      {SHOP_INFO.name}
+                    </span>
+                  </div>
+                  <div className="text-[10px] font-bold text-blue-800 uppercase leading-tight mt-0.5">
+                    {JEWEL_LOAN_COMPANY_DETAILS?.branchBox?.city?.split('-')[0]?.trim() || 'KRISHNAGIRI MAIN'} BRANCH
+                  </div>
+                  <div className="text-[9.5px] text-gray-700 leading-tight">
+                    Ph: {SHOP_INFO.phone}
+                  </div>
                 </div>
               </div>
 
