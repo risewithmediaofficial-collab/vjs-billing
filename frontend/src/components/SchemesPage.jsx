@@ -31,19 +31,17 @@ function PassbookFront({ scheme, totalPaid, bonusAmt, estimatedMaturityValue, sh
       {/* ── Top Header (Common across all bills) ── */}
       <div className="border-b-2 border-amber-500 pb-2.5 mb-2">
         <div className="flex items-start justify-between">
-          <div className="flex items-start gap-2.5">
-            <div className={`w-11 h-11 rounded-xl flex items-center justify-center shadow-sm shrink-0 border p-1 bg-white ${
+          <div className="flex flex-col items-start">
+            <div className={`w-14 h-14 rounded-xl flex items-center justify-center shadow-sm shrink-0 border p-1 bg-white mb-1 ${
               isSilver ? 'border-slate-400' : 'border-amber-400'
             }`}>
               <img src="/logo-icon.png" alt="Logo" className="w-full h-full object-contain" />
             </div>
-            <div>
-              <h1 className="font-extrabold text-sm sm:text-base text-gray-900 tracking-wide uppercase leading-tight">
-                {shopInfo.name || 'SRI VIJHAY LAKSHMI JEWEL PALACE'}
-              </h1>
-              <p className="text-[10px] text-gray-600 leading-tight mt-0.5">{shopInfo.address}</p>
-              <p className="text-[10px] text-gray-600">Ph: {shopInfo.phone} | Email: {shopInfo.email}</p>
-            </div>
+            <h1 className="font-extrabold text-sm sm:text-base text-gray-900 tracking-wide uppercase leading-tight">
+              {shopInfo.name || 'SRI VIJHAY LAKSHMI JEWEL PALACE'}
+            </h1>
+            <p className="text-[10px] text-gray-600 leading-tight mt-0.5">{shopInfo.address}</p>
+            <p className="text-[10px] text-gray-600">Ph: {shopInfo.phone} | Email: {shopInfo.email}</p>
           </div>
           <div className="text-right text-[10px] text-gray-600 shrink-0">
             <p className="font-semibold text-gray-700">GSTIN: {shopInfo.gstNumber}</p>
@@ -246,17 +244,15 @@ function PassbookBack({ scheme, shopInfo }) {
       {/* ── Top Header (Common across all bills) ── */}
       <div className="border-b-2 border-amber-500 pb-2.5 mb-2">
         <div className="flex items-start justify-between">
-          <div className="flex items-start gap-2.5">
-            <div className="w-11 h-11 rounded-xl bg-white flex items-center justify-center shadow-sm shrink-0 border border-amber-400 p-1">
+          <div className="flex flex-col items-start">
+            <div className="w-14 h-14 rounded-xl bg-white flex items-center justify-center shadow-sm shrink-0 border border-amber-400 p-1 mb-1">
               <img src="/logo-icon.png" alt="Logo" className="w-full h-full object-contain" />
             </div>
-            <div>
-              <h2 className="font-extrabold text-sm sm:text-base text-gray-900 tracking-wide uppercase leading-tight">
-                {shopInfo.name || 'SRI VIJHAY LAKSHMI JEWEL PALACE'}
-              </h2>
-              <p className="text-[10px] text-gray-600 leading-tight mt-0.5">{shopInfo.address}</p>
-              <p className="text-[10px] text-gray-600">Ph: {shopInfo.phone} | Email: {shopInfo.email}</p>
-            </div>
+            <h2 className="font-extrabold text-sm sm:text-base text-gray-900 tracking-wide uppercase leading-tight">
+              {shopInfo.name || 'SRI VIJHAY LAKSHMI JEWEL PALACE'}
+            </h2>
+            <p className="text-[10px] text-gray-600 leading-tight mt-0.5">{shopInfo.address}</p>
+            <p className="text-[10px] text-gray-600">Ph: {shopInfo.phone} | Email: {shopInfo.email}</p>
           </div>
           <div className="text-right text-[10px] text-gray-600 shrink-0">
             <p className="font-semibold text-gray-700">GSTIN: {shopInfo.gstNumber}</p>

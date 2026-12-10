@@ -69,24 +69,24 @@ function SidebarComponent({ activeTab, setActiveTab, currentStaff, onLogout, col
         `}
       >
         {/* Logo & Close Button */}
-        <div className="flex items-center gap-2.5 px-4 py-4 border-b border-gray-100">
-          <div className="w-10 h-10 rounded-xl bg-[#ffffd6]/60 border border-[#dccd88] flex items-center justify-center shrink-0 shadow-xs p-1">
-            <img src="/logo-icon.png" alt="Sri Vijhay Lakshmi Jewel Palace" className="w-full h-full object-contain" />
-          </div>
-          {!collapsed && (
-            <div className="animate-fade-in overflow-hidden min-w-0">
-              <p className="font-cinzel text-xs font-black text-[#551f1f] leading-tight tracking-wide truncate">SRI VIJHAY LAKSHMI</p>
-              <p className="text-[9.5px] text-[#a49141] font-bold tracking-widest uppercase truncate">JEWEL PALACE</p>
-            </div>
-          )}
+        <div className="relative flex flex-col items-center text-center px-4 py-4 border-b border-gray-100">
           {!collapsed && (
             <button
               onClick={() => setCollapsed(true)}
-              className="ml-auto text-gray-400 hover:text-gray-700 transition-colors p-1.5 rounded-lg hover:bg-gray-100 lg:hidden"
+              className="absolute top-3 right-3 text-gray-400 hover:text-gray-700 transition-colors p-1.5 rounded-lg hover:bg-gray-100 lg:hidden"
               title="Close Sidebar"
             >
               <X size={20} />
             </button>
+          )}
+          <div className={`${collapsed ? 'w-11 h-11' : 'w-16 h-16'} flex items-center justify-center shrink-0 transition-all`}>
+            <img src="/logo-icon.png" alt="Sri Vijhay Lakshmi Jewel Palace" className="w-full h-full object-contain drop-shadow-xs" />
+          </div>
+          {!collapsed && (
+            <div className="animate-fade-in overflow-hidden min-w-0 mt-1">
+              <p className="font-cinzel text-xs font-black text-[#551f1f] leading-tight tracking-wide">SRI VIJHAY LAKSHMI</p>
+              <p className="text-[9.5px] text-[#a49141] font-bold tracking-widest uppercase mt-0.5">JEWEL PALACE</p>
+            </div>
           )}
         </div>
 

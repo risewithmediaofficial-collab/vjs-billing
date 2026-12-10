@@ -91,16 +91,14 @@ function BillContent({ bill, viewMode }) {
 
       {/* ── Top Header ─────────────────────────────────────────── */}
       <div className="border-b-2 border-amber-500 pb-3 mb-2">
-        <div className="flex items-start justify-between">
-          <div className="flex items-start gap-2.5">
-            <div className="w-12 h-12 rounded-xl bg-[#ffffd6]/60 flex items-center justify-center shadow-sm shrink-0 border border-amber-400 p-1">
+        <div className="flex items-start justify-between gap-3">
+          <div className="flex flex-col items-start">
+            <div className="w-16 h-16 flex items-center justify-center shrink-0 mb-1">
               <img src="/logo-icon.png" alt="Logo" className="w-full h-full object-contain" />
             </div>
-            <div>
-              <h1 className="font-extrabold text-base text-gray-900 tracking-wide uppercase">{SHOP_INFO.name}</h1>
-              <p className="text-[10px] text-gray-600 leading-tight">{SHOP_INFO.address}</p>
-              <p className="text-[10px] text-gray-600">Ph: {SHOP_INFO.phone} | Email: {SHOP_INFO.email}</p>
-            </div>
+            <h1 className="font-extrabold text-base text-gray-900 tracking-wide uppercase leading-tight">{SHOP_INFO.name}</h1>
+            <p className="text-[10px] text-gray-600 leading-tight mt-0.5">{SHOP_INFO.address}</p>
+            <p className="text-[10px] text-gray-600">Ph: {SHOP_INFO.phone} | Email: {SHOP_INFO.email}</p>
           </div>
           <div className="text-right text-[10px] text-gray-600 shrink-0">
             <p className="font-semibold text-gray-700">GSTIN: {SHOP_INFO.gstNumber}</p>
@@ -416,8 +414,8 @@ export function BillBacksideTerms({ shopInfo = SHOP_INFO }) {
       {/* ── Top Orange / Amber Banner ─────────────────────────────── */}
       <div className="bg-gradient-to-r from-amber-500 via-orange-500 to-amber-600 text-white px-6 py-5 text-center relative shadow-inner">
         {/* Diamond / Jewellery Logo Mark */}
-        <div className="flex justify-center mb-1.5">
-          <div className="w-11 h-11 border border-white/60 rounded-xl flex items-center justify-center bg-white/95 shadow-xs p-1">
+        <div className="flex justify-center mb-2">
+          <div className="w-16 h-16 border border-white/70 rounded-2xl flex items-center justify-center bg-white/95 shadow-sm p-1.5">
             <img src="/logo-icon.png" alt="Logo" className="w-full h-full object-contain" />
           </div>
         </div>

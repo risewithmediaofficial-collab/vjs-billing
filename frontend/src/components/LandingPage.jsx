@@ -212,22 +212,22 @@ export default function LandingPage({
 
       {/* ── 2. Main Luxury Header & Navigation Bar ── */}
       <header className="sticky top-0 z-40 bg-[#fefefe]/95 backdrop-blur-md border-b border-[#cbadab]/40 shadow-xs w-full max-w-full">
-        <div className="max-w-7xl mx-auto px-2.5 sm:px-6 lg:px-8 h-14 sm:h-20 flex items-center justify-between gap-1 sm:gap-4">
+        <div className="max-w-7xl mx-auto px-2.5 sm:px-6 lg:px-8 py-1.5 sm:py-2 min-h-16 sm:min-h-24 flex items-center justify-between gap-1.5 sm:gap-4">
           
-          {/* Brand Logo */}
-          <div className="flex items-center gap-1.5 sm:gap-2.5 shrink-0 min-w-0">
-            <a href="#" className="w-8 h-8 sm:w-11 sm:h-11 rounded-lg sm:rounded-xl bg-[#ffffd6]/80 border border-[#dccd88] flex items-center justify-center shrink-0 shadow-xs p-0.5 sm:p-1">
-              <img src="/logo-icon.png" alt="Sri Vijhay Lakshmi Jewel Palace" className="w-full h-full object-contain" />
-            </a>
-            <a href="#" className="flex flex-col justify-center min-w-0">
-              <span className="font-cinzel text-[9.5px] xs:text-[10.5px] sm:text-sm lg:text-base font-black tracking-wide text-[#551f1f] uppercase whitespace-nowrap leading-tight">
+          {/* Brand Logo (Larger logo on top, name below) */}
+          <a href="#" className="flex flex-col items-center text-center shrink-0 min-w-0 group">
+            <div className="w-11 h-11 sm:w-14 sm:h-14 flex items-center justify-center shrink-0">
+              <img src="/logo-icon.png" alt="Sri Vijhay Lakshmi Jewel Palace" className="w-full h-full object-contain drop-shadow-xs group-hover:scale-105 transition-transform" />
+            </div>
+            <div className="flex flex-col items-center leading-none mt-0.5">
+              <span className="font-cinzel text-[8.5px] xs:text-[9.5px] sm:text-xs lg:text-[13px] font-black tracking-wide text-[#551f1f] uppercase whitespace-nowrap leading-tight">
                 SRI VIJHAY LAKSHMI
               </span>
-              <span className="text-[7.5px] xs:text-[8px] sm:text-[10px] font-bold tracking-[0.16em] text-[#a49141] uppercase whitespace-nowrap leading-none mt-0.5">
+              <span className="text-[7px] xs:text-[7.5px] sm:text-[9.5px] font-bold tracking-[0.18em] text-[#a49141] uppercase whitespace-nowrap leading-none">
                 JEWEL PALACE
               </span>
-            </a>
-          </div>
+            </div>
+          </a>
 
           {/* Desktop Navigation Links */}
           <nav className="hidden lg:flex items-center gap-4 xl:gap-7 text-xs xl:text-[13px] font-semibold tracking-wide text-gray-700 shrink-0">
@@ -304,15 +304,13 @@ export default function LandingPage({
             aria-hidden="true"
           />
           <div className="relative w-[85vw] max-w-[320px] bg-white h-full shadow-2xl flex flex-col border-l border-[#cbadab] p-4 sm:p-6 space-y-4 overflow-y-auto">
-            <div className="flex items-center justify-between border-b border-gray-100 pb-3">
-              <div className="flex items-center gap-2.5 min-w-0">
-                <div className="w-9 h-9 rounded-xl bg-[#ffffd6]/80 border border-[#dccd88] flex items-center justify-center shadow-xs p-0.5 shrink-0">
+            <div className="flex items-start justify-between border-b border-gray-100 pb-3">
+              <div className="flex flex-col items-center text-center flex-1 pl-6">
+                <div className="w-16 h-16 flex items-center justify-center shrink-0 mb-1">
                   <img src="/logo-icon.png" alt="Logo" className="w-full h-full object-contain" />
                 </div>
-                <div className="min-w-0">
-                  <span className="font-cinzel text-xs font-black text-[#551f1f] block leading-tight">SRI VIJHAY LAKSHMI</span>
-                  <span className="text-[8.5px] text-[#a49141] font-bold tracking-widest uppercase block">JEWEL PALACE</span>
-                </div>
+                <span className="font-cinzel text-xs font-black text-[#551f1f] block leading-tight">SRI VIJHAY LAKSHMI</span>
+                <span className="text-[9px] text-[#a49141] font-bold tracking-widest uppercase block mt-0.5">JEWEL PALACE</span>
               </div>
               <button
                 onClick={() => setMobileNavOpen(false)}
@@ -1354,8 +1352,8 @@ export default function LandingPage({
             
             {/* Col 1: Brand Info */}
             <div className="space-y-3">
-              <div className="inline-block bg-[#fefefe] rounded-2xl p-2.5 shadow-md border border-[#dccd88]">
-                <img src="/logo.png" alt="SRI VIJHAY LAKSHMI JEWEL PALACE" className="h-20 w-auto object-contain" />
+              <div className="inline-block bg-[#fefefe] rounded-2xl p-3 shadow-md border border-[#dccd88]">
+                <img src="/logo.png" alt="SRI VIJHAY LAKSHMI JEWEL PALACE" className="h-28 w-auto object-contain" />
               </div>
               <span className="font-cinzel text-base font-bold text-white tracking-wider block">SRI VIJHAY LAKSHMI JEWEL PALACE</span>
               <p className="text-[11.5px] leading-relaxed">

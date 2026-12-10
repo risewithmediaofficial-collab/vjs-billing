@@ -222,15 +222,13 @@ function LoanCardBillPreview({ loan, initialSide = 'front', onClose }) {
               {/* ── HEADER SECTION ── */}
               <div className="border-b-2 border-gray-900 pb-2 mb-2">
                 <div className="flex items-start justify-between gap-2">
-                  <div className="flex items-start gap-2 flex-1">
-                    <div className="w-11 h-11 rounded-xl border border-amber-400 flex items-center justify-center shrink-0 bg-[#ffffd6]/60 p-1">
+                  <div className="flex flex-col items-start flex-1">
+                    <div className="w-16 h-16 flex items-center justify-center shrink-0 mb-1">
                       <img src="/logo-icon.png" alt="Logo" className="w-full h-full object-contain" />
                     </div>
-                    <div>
-                      <div className="font-black text-lg tracking-wide uppercase text-gray-900 leading-tight">{SHOP_INFO.name}</div>
-                      <div className="text-[10px] text-gray-600 leading-tight">{SHOP_INFO.address}</div>
-                      <div className="text-[10px] text-gray-600">Ph: {SHOP_INFO.phone}{SHOP_INFO.gstNumber ? ` | GST: ${SHOP_INFO.gstNumber}` : ''}</div>
-                    </div>
+                    <div className="font-black text-base sm:text-lg tracking-wide uppercase text-gray-900 leading-tight">{SHOP_INFO.name}</div>
+                    <div className="text-[10px] text-gray-600 leading-tight mt-0.5">{SHOP_INFO.address}</div>
+                    <div className="text-[10px] text-gray-600">Ph: {SHOP_INFO.phone}{SHOP_INFO.gstNumber ? ` | GST: ${SHOP_INFO.gstNumber}` : ''}</div>
                   </div>
                   <div className="text-right shrink-0">
                     <div className="font-mono font-black text-sm text-gray-900 border-2 border-gray-800 px-2 py-0.5 rounded">{loan.loanNumber}</div>
@@ -906,22 +904,18 @@ function LoanCustomerCardModal({ loan, onClose }) {
           >
             {/* Top Row: Shop Info Left, Packet No Right */}
             <div className="flex items-start justify-between gap-2 border-b border-blue-300 pb-2">
-              <div className="flex-1 flex items-start gap-2">
-                <div className="w-9 h-9 rounded-lg bg-white border border-blue-200 flex items-center justify-center shrink-0 p-0.5 shadow-2xs">
+              <div className="flex-1 flex flex-col items-start">
+                <div className="w-14 h-14 rounded-xl bg-white border border-blue-200 flex items-center justify-center shrink-0 p-1 shadow-2xs mb-1">
                   <img src="/logo-icon.png" alt="Logo" className="w-full h-full object-contain" />
                 </div>
-                <div>
-                  <div className="flex items-center gap-1">
-                    <span className="font-black text-xs sm:text-sm text-blue-950 uppercase tracking-wide leading-tight">
-                      {SHOP_INFO.name}
-                    </span>
-                  </div>
-                  <div className="text-[10px] font-bold text-blue-800 uppercase leading-tight mt-0.5">
-                    {JEWEL_LOAN_COMPANY_DETAILS?.branchBox?.city?.split('-')[0]?.trim() || 'KRISHNAGIRI MAIN'} BRANCH
-                  </div>
-                  <div className="text-[9.5px] text-gray-700 leading-tight">
-                    Ph: {SHOP_INFO.phone}
-                  </div>
+                <span className="font-black text-xs sm:text-sm text-blue-950 uppercase tracking-wide leading-tight">
+                  {SHOP_INFO.name}
+                </span>
+                <div className="text-[10px] font-bold text-blue-800 uppercase leading-tight mt-0.5">
+                  {JEWEL_LOAN_COMPANY_DETAILS?.branchBox?.city?.split('-')[0]?.trim() || 'KRISHNAGIRI MAIN'} BRANCH
+                </div>
+                <div className="text-[9.5px] text-gray-700 leading-tight">
+                  Ph: {SHOP_INFO.phone}
                 </div>
               </div>
 
